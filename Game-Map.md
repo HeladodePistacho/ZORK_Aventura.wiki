@@ -11,4 +11,4 @@
 * Book Shelves
 * Center of the room
 
-![My Zork Map](https://github.com/HeladodePistacho/MYZORK/blob/master/ZorkMap.png)
+![My Zork Map](https://github.com/HeladodePistacho/MYZORK/blob/master/Miscelanious/ZorkMap.png)
